@@ -14,13 +14,13 @@
 
 #### Desde un principio por eleccion el programa  esta escrito en C# con 3 ventanas las cuales cumplen con la funcion de 
  
-## VENTANA 1 
-# EMISOR
+### VENTANA 1 
+#### EMISOR
 
-## VENTANA 2 
-# RECEPTOR 
+### VENTANA 2 
+#### RECEPTOR 
 
 # VENTANA  CENTRAL
-Esta ventana tiene y cumple la funcion de crear las llaves para  cada mensaje que se genere  luego de que cada llave sea puesta en su respecto mensaje
+Esta ventana tiene y cumple la funcion de crear las llaves para  cada mensaje que se genere  luego de que cada llave sea puesta en su respecto mensaje, teniendo encuenta los protocolos de mensaje sy cada llave lista para proporcionar confidencialidad del mensaje.
 
 
